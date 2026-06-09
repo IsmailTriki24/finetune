@@ -1,0 +1,12 @@
+gcve_cache/
+top_2000/
+bulletins/
+dataset.jsonl
+bulletin_to_cves.json
+gcve_failed.json
+__pycache__/
+*.pyc
+.DS_Store
+bulletin_model/
+bulletin_model_v2/
+bulletin_model_v3/
